@@ -1,13 +1,13 @@
-# POST http://localhost:5000/api/auth/register
-# Content-Type: application/json
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
 
-# {
-#   "email": "sprofileview@gmail.com",
-#   "password": "123456",
-#   "phone":"1234567890",
-#   "name": "Test User",
-#   "confirmPassword":"123456"
-# }
+{
+  "email": "sprofilevuyuiew@gmail.com",
+  "password": "123456",
+  "phone":"1234567890",
+  "name": "Test User",
+  "confirmPassword":"123456"
+}
 
 
 # POST http://localhost:5000/api/auth/login
