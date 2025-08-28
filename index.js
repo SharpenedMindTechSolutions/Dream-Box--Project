@@ -9,7 +9,14 @@ dotenv.config();
 const app = express();
 connectDB();
 
-const allowedOrigins = ["https://dream-box.netlify.app/"];
+app.use(
+  cors({
+    origin: "https://dream-box.netlify.app", 
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+    credentials: true,
+  })
+);
 
 const corsOptions = {
   origin: function (origin, callback) {
